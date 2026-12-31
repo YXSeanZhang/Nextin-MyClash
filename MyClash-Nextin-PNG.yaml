@@ -1,305 +1,298 @@
-# Adapted from https://github.com/AIsouler/MyClash (Config/mihomoConfig.yaml) for Nextin
 x-nextin:
   version: 1
   mode: subscription-template
 proxies: []
 proxy-groups:
-  - name: 默认代理
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Proxy.png
+  - name: 🚀 默认代理
     type: select
     proxies:
-      - 手动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-      - 自动选择
-  - name: 手动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Static.png
+      - 👆 手动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - ⚡ 自动选择
+      - 🌍 其他地区
+  - name: 👆 手动选择
     type: select
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
-  - name: 自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: ⚡ 自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: FCM
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Fcm.png
+  - name: 🔔 FCM
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: YouTube
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/YouTube.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 📺 YouTube
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Google
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Google.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🔍 Google
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: AI
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/OpenAI.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🤖 AI
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: GitHub
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/GitHub.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🐙 GitHub
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Microsoft
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Microsoft.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🪟 Microsoft
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Apple
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Apple.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🍎 Apple
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Telegram
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Telegram.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: ✈️ Telegram
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Steam
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Steam.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🎮 Steam
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: TikTok
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/TikTok.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🎵 TikTok
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Twitter
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Twitter.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🐦 Twitter
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Meta
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Meta.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 💬 Meta
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Netflix
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Netflix.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🎬 Netflix
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Emby
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Emby.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🎞️ Emby
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: Spotify
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Spotify.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🎧 Spotify
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: AdBlock
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/AdBlock.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🛡️ AdBlock
     type: select
     proxies:
       - REJECT
       - REJECT-DROP
       - PASS
-  - name: 漏网之鱼
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Stack.png
+  - name: 🐟 漏网之鱼
     type: select
     proxies:
-      - 默认代理
-      - 手动选择
-      - 自动选择
-      - 直连
-      - 香港
-      - 日本
-      - 美国
-      - 新加坡
-      - 台湾
-      - 低倍率节点
-      - 高倍率节点
-      - 家宽节点
-  - name: 直连
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/China.png
+      - 🚀 默认代理
+      - 👆 手动选择
+      - ⚡ 自动选择
+      - 🏠 直连
+      - 🇭🇰 香港
+      - 🇯🇵 日本
+      - 🇺🇸 美国
+      - 🇸🇬 新加坡
+      - 🇹🇼 台湾
+      - 💰 低倍率节点
+      - 💎 高倍率节点
+      - 🏡 家宽节点
+      - 🌍 其他地区
+  - name: 🏠 直连
     type: select
     proxies:
       - DIRECT
-  - name: 香港
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/HongKong.png
+  - name: 🇭🇰 香港
     type: select
     proxies:
-      - 香港-自动选择
+      - 🇭🇰 香港-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong)
-  - name: 香港-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🇭🇰 香港-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -307,16 +300,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 日本
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Japan.png
+  - name: 🇯🇵 日本
     type: select
     proxies:
-      - 日本-自动选择
+      - 🇯🇵 日本-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan)
-  - name: 日本-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🇯🇵 日本-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -324,16 +315,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 美国
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/America.png
+  - name: 🇺🇸 美国
     type: select
     proxies:
-      - 美国-自动选择
+      - 🇺🇸 美国-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states)
-  - name: 美国-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🇺🇸 美国-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -341,16 +330,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 新加坡
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Singapore.png
+  - name: 🇸🇬 新加坡
     type: select
     proxies:
-      - 新加坡-自动选择
+      - 🇸🇬 新加坡-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore)
-  - name: 新加坡-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🇸🇬 新加坡-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -358,16 +345,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 台湾
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Taiwan.png
+  - name: 🇹🇼 台湾
     type: select
     proxies:
-      - 台湾-自动选择
+      - 🇹🇼 台湾-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan)
-  - name: 台湾-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🇹🇼 台湾-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -375,16 +360,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 低倍率节点
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Available.png
+  - name: 💰 低倍率节点
     type: select
     proxies:
-      - 低倍率节点-自动选择
+      - 💰 低倍率节点-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(^(?!.*(?:剩|期)).*(?:(?<![\d.])0(\.[0-5]|[*×✕✖⨯⨉x倍]))|(?:[*×✕✖⨯⨉x]0(?:\s|$))|^(?!.*(?:客户端|软件)).*下载|低倍|实验性|(?<![A-Za-z])free(?![A-Za-z]))
-  - name: 低倍率节点-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 💰 低倍率节点-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -392,16 +375,14 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 高倍率节点
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Airport.png
+  - name: 💎 高倍率节点
     type: select
     proxies:
-      - 高倍率节点-自动选择
+      - 💎 高倍率节点-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(?:[*×✕✖⨯⨉x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?)|(?:(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×✕✖⨯⨉x]))
-  - name: 高倍率节点-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 💎 高倍率节点-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -409,20 +390,33 @@ proxy-groups:
     url: https://captive.apple.com
     interval: 600
     lazy: true
-  - name: 家宽节点
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Home.png
+  - name: 🏡 家宽节点
     type: select
     proxies:
-      - 家宽节点-自动选择
+      - 🏡 家宽节点-自动选择
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential)
-  - name: 家宽节点-自动选择
-    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+  - name: 🏡 家宽节点-自动选择
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 🌍 其他地区
+    type: select
+    include-all-proxies: true
+    exclude-type: direct
+    exclude-filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong|🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan|🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states|🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore|🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan|剩余流量|到期时间|订阅更新|expire|traffic)
+    proxies:
+      - 🌍 其他地区-自动选择
+  - name: 🌍 其他地区-自动选择
+    type: url-test
+    include-all-proxies: true
+    exclude-type: direct
+    exclude-filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong|🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan|🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states|🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore|🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan|剩余流量|到期时间|订阅更新|expire|traffic)
     url: https://captive.apple.com
     interval: 600
     lazy: true
@@ -650,46 +644,46 @@ rule-providers:
     url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-ads.mrs
     interval: 86400
 rules:
-  - RULE-SET,category-ads,AdBlock
+  - RULE-SET,category-ads,🛡️ AdBlock
   - RULE-SET,private,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
-  - RULE-SET,geolocation-cn,直连
-  - RULE-SET,games_cn,直连
-  - RULE-SET,games_download_cn,直连
-  - RULE-SET,synology,直连
-  - RULE-SET,nvidia_cn,直连
-  - RULE-SET,apple_cn,直连
-  - RULE-SET,microsoft_cn,直连
-  - RULE-SET,googlefcm,FCM
-  - RULE-SET,youtube,YouTube
-  - RULE-SET,google,Google
-  - RULE-SET,ai,AI
-  - DOMAIN,cdn.usefathom.com,AI
-  - DOMAIN-SUFFIX,intercom.io,AI
-  - DOMAIN-SUFFIX,intercomcdn.com,AI
-  - RULE-SET,github,GitHub
-  - RULE-SET,microsoft,Microsoft
-  - RULE-SET,apple,Apple
-  - RULE-SET,telegram,Telegram
-  - RULE-SET,steam,Steam
-  - RULE-SET,tiktok,TikTok
-  - RULE-SET,twitter,Twitter
-  - RULE-SET,meta,Meta
-  - RULE-SET,netflix,Netflix
-  - RULE-SET,emby,Emby
-  - RULE-SET,spotify,Spotify
-  - RULE-SET,geolocation-!cn,默认代理
-  - RULE-SET,cn_ip,直连
+  - RULE-SET,geolocation-cn,🏠 直连
+  - RULE-SET,games_cn,🏠 直连
+  - RULE-SET,games_download_cn,🏠 直连
+  - RULE-SET,synology,🏠 直连
+  - RULE-SET,nvidia_cn,🏠 直连
+  - RULE-SET,apple_cn,🏠 直连
+  - RULE-SET,microsoft_cn,🏠 直连
+  - RULE-SET,googlefcm,🔔 FCM
+  - RULE-SET,youtube,📺 YouTube
+  - RULE-SET,google,🔍 Google
+  - RULE-SET,ai,🤖 AI
+  - DOMAIN,cdn.usefathom.com,🤖 AI
+  - DOMAIN-SUFFIX,intercom.io,🤖 AI
+  - DOMAIN-SUFFIX,intercomcdn.com,🤖 AI
+  - RULE-SET,github,🐙 GitHub
+  - RULE-SET,microsoft,🪟 Microsoft
+  - RULE-SET,apple,🍎 Apple
+  - RULE-SET,telegram,✈️ Telegram
+  - RULE-SET,steam,🎮 Steam
+  - RULE-SET,tiktok,🎵 TikTok
+  - RULE-SET,twitter,🐦 Twitter
+  - RULE-SET,meta,💬 Meta
+  - RULE-SET,netflix,🎬 Netflix
+  - RULE-SET,emby,🎞️ Emby
+  - RULE-SET,spotify,🎧 Spotify
+  - RULE-SET,geolocation-!cn,🚀 默认代理
+  - RULE-SET,cn_ip,🏠 直连
   - RULE-SET,private_ip,DIRECT
-  - RULE-SET,google_ip,Google
-  - RULE-SET,microsoft_ip,Microsoft
-  - RULE-SET,apple_ip,Apple
-  - RULE-SET,telegram_ip,Telegram
-  - RULE-SET,steam_ip,Steam
-  - RULE-SET,tiktok_ip,TikTok
-  - RULE-SET,twitter_ip,Twitter
-  - RULE-SET,facebook_ip,Meta
-  - RULE-SET,netflix_ip,Netflix
-  - RULE-SET,spotify_ip,Spotify
-  - MATCH,漏网之鱼
+  - RULE-SET,google_ip,🔍 Google
+  - RULE-SET,microsoft_ip,🪟 Microsoft
+  - RULE-SET,apple_ip,🍎 Apple
+  - RULE-SET,telegram_ip,✈️ Telegram
+  - RULE-SET,steam_ip,🎮 Steam
+  - RULE-SET,tiktok_ip,🎵 TikTok
+  - RULE-SET,twitter_ip,🐦 Twitter
+  - RULE-SET,facebook_ip,💬 Meta
+  - RULE-SET,netflix_ip,🎬 Netflix
+  - RULE-SET,spotify_ip,🎧 Spotify
+  - MATCH,🐟 漏网之鱼
   - NETWORK,UDP,REJECT
