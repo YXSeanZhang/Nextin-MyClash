@@ -1,0 +1,695 @@
+# Adapted from https://github.com/AIsouler/MyClash (Config/mihomoConfig.yaml) for Nextin
+x-nextin:
+  version: 1
+  mode: subscription-template
+proxies: []
+proxy-groups:
+  - name: 默认代理
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Proxy.png
+    type: select
+    proxies:
+      - 手动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+      - 自动选择
+  - name: 手动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Static.png
+    type: select
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+  - name: 自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: FCM
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Fcm.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: YouTube
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/YouTube.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Google
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Google.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: AI
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/OpenAI.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: GitHub
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/GitHub.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Microsoft
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Microsoft.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Apple
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Apple.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Telegram
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Telegram.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Steam
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Steam.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: TikTok
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/TikTok.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Twitter
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Twitter.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Meta
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Meta.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Netflix
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Netflix.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Emby
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Emby.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: Spotify
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Spotify.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: AdBlock
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/AdBlock.png
+    type: select
+    proxies:
+      - REJECT
+      - REJECT-DROP
+      - PASS
+  - name: 漏网之鱼
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Stack.png
+    type: select
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - 直连
+      - 香港
+      - 日本
+      - 美国
+      - 新加坡
+      - 台湾
+      - 低倍率节点
+      - 高倍率节点
+      - 家宽节点
+  - name: 直连
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/China.png
+    type: select
+    proxies:
+      - DIRECT
+  - name: 香港
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/HongKong.png
+    type: select
+    proxies:
+      - 香港-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong)
+  - name: 香港-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 日本
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Japan.png
+    type: select
+    proxies:
+      - 日本-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan)
+  - name: 日本-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 美国
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/America.png
+    type: select
+    proxies:
+      - 美国-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states)
+  - name: 美国-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 新加坡
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Singapore.png
+    type: select
+    proxies:
+      - 新加坡-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore)
+  - name: 新加坡-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 台湾
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Taiwan.png
+    type: select
+    proxies:
+      - 台湾-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan)
+  - name: 台湾-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 低倍率节点
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Available.png
+    type: select
+    proxies:
+      - 低倍率节点-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(^(?!.*(?:剩|期)).*(?:(?<![\d.])0(\.[0-5]|[*×✕✖⨯⨉x倍]))|(?:[*×✕✖⨯⨉x]0(?:\s|$))|^(?!.*(?:客户端|软件)).*下载|低倍|实验性|(?<![A-Za-z])free(?![A-Za-z]))
+  - name: 低倍率节点-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(^(?!.*(?:剩|期)).*(?:(?<![\d.])0(\.[0-5]|[*×✕✖⨯⨉x倍]))|(?:[*×✕✖⨯⨉x]0(?:\s|$))|^(?!.*(?:客户端|软件)).*下载|低倍|实验性|(?<![A-Za-z])free(?![A-Za-z]))
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 高倍率节点
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Airport.png
+    type: select
+    proxies:
+      - 高倍率节点-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(?:[*×✕✖⨯⨉x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?)|(?:(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×✕✖⨯⨉x]))
+  - name: 高倍率节点-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(?:[*×✕✖⨯⨉x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?)|(?:(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×✕✖⨯⨉x]))
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+  - name: 家宽节点
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Home.png
+    type: select
+    proxies:
+      - 家宽节点-自动选择
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential)
+  - name: 家宽节点-自动选择
+    icon: https://raw.githubusercontent.com/YXSeanZhang/Nextin-MyClash/main/icons/png/Auto.png
+    type: url-test
+    include-all-proxies: true
+    exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
+    filter: (?i)(家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential)
+    url: https://captive.apple.com
+    interval: 600
+    lazy: true
+rule-providers:
+  private:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/private.mrs
+    interval: 86400
+  private_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/private.mrs
+    interval: 86400
+  games_cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-games@cn.mrs
+    interval: 86400
+  games_download_cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-game-platforms-download@cn.mrs
+    interval: 86400
+  synology:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/synology.mrs
+    interval: 86400
+  nvidia_cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/nvidia@cn.mrs
+    interval: 86400
+  apple_cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/apple@cn.mrs
+    interval: 86400
+  microsoft_cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/microsoft@cn.mrs
+    interval: 86400
+  geolocation-cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/geolocation-cn.mrs
+    interval: 86400
+  cn_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/cn.mrs
+    interval: 86400
+  googlefcm:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/googlefcm.mrs
+    interval: 86400
+  youtube:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/youtube.mrs
+    interval: 86400
+  google:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/google.mrs
+    interval: 86400
+  google_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/google.mrs
+    interval: 86400
+  ai:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-ai-!cn.mrs
+    interval: 86400
+  github:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/github.mrs
+    interval: 86400
+  microsoft:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/microsoft.mrs
+    interval: 86400
+  microsoft_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/microsoft.mrs
+    interval: 86400
+  apple:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/apple.mrs
+    interval: 86400
+  apple_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/apple.mrs
+    interval: 86400
+  telegram:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/telegram.mrs
+    interval: 86400
+  telegram_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/telegram.mrs
+    interval: 86400
+  steam:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/steam.mrs
+    interval: 86400
+  steam_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/steam.mrs
+    interval: 86400
+  tiktok:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/tiktok.mrs
+    interval: 86400
+  tiktok_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/tiktok.mrs
+    interval: 86400
+  twitter:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/twitter.mrs
+    interval: 86400
+  twitter_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/twitter.mrs
+    interval: 86400
+  meta:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/meta.mrs
+    interval: 86400
+  facebook_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/facebook.mrs
+    interval: 86400
+  netflix:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/netflix.mrs
+    interval: 86400
+  netflix_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/netflix.mrs
+    interval: 86400
+  emby:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-emby.mrs
+    interval: 86400
+  spotify:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/spotify.mrs
+    interval: 86400
+  spotify_ip:
+    type: http
+    format: mrs
+    behavior: ipcidr
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geoip/spotify.mrs
+    interval: 86400
+  geolocation-!cn:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/geolocation-!cn.mrs
+    interval: 86400
+  category-ads:
+    type: http
+    format: mrs
+    behavior: domain
+    url: https://fastly.jsdelivr.net/gh/appshubcc/bett-rules@meta/geo/geosite/category-ads.mrs
+    interval: 86400
+rules:
+  - RULE-SET,category-ads,AdBlock
+  - RULE-SET,private,DIRECT
+  - RULE-SET,private_ip,DIRECT,no-resolve
+  - RULE-SET,geolocation-cn,直连
+  - RULE-SET,games_cn,直连
+  - RULE-SET,games_download_cn,直连
+  - RULE-SET,synology,直连
+  - RULE-SET,nvidia_cn,直连
+  - RULE-SET,apple_cn,直连
+  - RULE-SET,microsoft_cn,直连
+  - RULE-SET,googlefcm,FCM
+  - RULE-SET,youtube,YouTube
+  - RULE-SET,google,Google
+  - RULE-SET,ai,AI
+  - DOMAIN,cdn.usefathom.com,AI
+  - DOMAIN-SUFFIX,intercom.io,AI
+  - DOMAIN-SUFFIX,intercomcdn.com,AI
+  - RULE-SET,github,GitHub
+  - RULE-SET,microsoft,Microsoft
+  - RULE-SET,apple,Apple
+  - RULE-SET,telegram,Telegram
+  - RULE-SET,steam,Steam
+  - RULE-SET,tiktok,TikTok
+  - RULE-SET,twitter,Twitter
+  - RULE-SET,meta,Meta
+  - RULE-SET,netflix,Netflix
+  - RULE-SET,emby,Emby
+  - RULE-SET,spotify,Spotify
+  - RULE-SET,geolocation-!cn,默认代理
+  - RULE-SET,cn_ip,直连
+  - RULE-SET,private_ip,DIRECT
+  - RULE-SET,google_ip,Google
+  - RULE-SET,microsoft_ip,Microsoft
+  - RULE-SET,apple_ip,Apple
+  - RULE-SET,telegram_ip,Telegram
+  - RULE-SET,steam_ip,Steam
+  - RULE-SET,tiktok_ip,TikTok
+  - RULE-SET,twitter_ip,Twitter
+  - RULE-SET,facebook_ip,Meta
+  - RULE-SET,netflix_ip,Netflix
+  - RULE-SET,spotify_ip,Spotify
+  - MATCH,漏网之鱼
+  - NETWORK,UDP,REJECT
