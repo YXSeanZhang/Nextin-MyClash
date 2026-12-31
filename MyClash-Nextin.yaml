@@ -5,6 +5,7 @@ x-nextin:
 proxies: []
 proxy-groups:
   - name: 默认代理
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Proxy.svg
     type: select
     proxies:
       - 手动选择
@@ -18,10 +19,12 @@ proxy-groups:
       - 家宽节点
       - 自动选择
   - name: 手动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Static.svg
     type: select
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
   - name: 自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -29,6 +32,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: FCM
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Fcm.svg
     type: select
     proxies:
       - 默认代理
@@ -44,6 +48,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: YouTube
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/YouTube.svg
     type: select
     proxies:
       - 默认代理
@@ -58,6 +63,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Google
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Google.svg
     type: select
     proxies:
       - 默认代理
@@ -72,6 +78,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: AI
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/OpenAI.svg
     type: select
     proxies:
       - 默认代理
@@ -86,6 +93,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: GitHub
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/GitHub.svg
     type: select
     proxies:
       - 默认代理
@@ -100,6 +108,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Microsoft
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Microsoft.svg
     type: select
     proxies:
       - 默认代理
@@ -115,6 +124,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Apple
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Apple.svg
     type: select
     proxies:
       - 默认代理
@@ -130,6 +140,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Telegram
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Telegram.svg
     type: select
     proxies:
       - 默认代理
@@ -144,6 +155,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Steam
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Steam.svg
     type: select
     proxies:
       - 默认代理
@@ -159,6 +171,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: TikTok
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/TikTok.svg
     type: select
     proxies:
       - 默认代理
@@ -173,6 +186,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Twitter
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Twitter.svg
     type: select
     proxies:
       - 默认代理
@@ -187,6 +201,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Meta
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Meta.svg
     type: select
     proxies:
       - 默认代理
@@ -201,6 +216,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Netflix
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Netflix.svg
     type: select
     proxies:
       - 默认代理
@@ -215,6 +231,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Emby
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Emby.svg
     type: select
     proxies:
       - 默认代理
@@ -230,6 +247,7 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: Spotify
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Spotify.svg
     type: select
     proxies:
       - 默认代理
@@ -245,12 +263,14 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: AdBlock
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/AdBlock.svg
     type: select
     proxies:
       - REJECT
       - REJECT-DROP
       - PASS
   - name: 漏网之鱼
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Stack.svg
     type: select
     proxies:
       - 默认代理
@@ -266,10 +286,12 @@ proxy-groups:
       - 高倍率节点
       - 家宽节点
   - name: 直连
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/China.svg
     type: select
     proxies:
       - DIRECT
   - name: 香港
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/HongKong.svg
     type: select
     proxies:
       - 香港-自动选择
@@ -277,6 +299,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇭🇰|香港|(?<![A-Za-z])HKG?(?![A-Za-z])|hong\s*kong)
   - name: 香港-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -285,6 +308,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 日本
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Japan.svg
     type: select
     proxies:
       - 日本-自动选择
@@ -292,6 +316,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇯🇵|日本|东京|大阪|京都|(?<![A-Za-z])JPN?(?![A-Za-z])|japan)
   - name: 日本-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -300,6 +325,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 美国
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/America.svg
     type: select
     proxies:
       - 美国-自动选择
@@ -307,6 +333,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇺🇸|美国|纽约|洛杉矶|旧金山|芝加哥|休斯顿|迈阿密|西雅图|波士顿|华盛顿|拉斯维加斯|圣何塞|(?<![A-Za-z])USA?(?![A-Za-z])|america|united\s*states)
   - name: 美国-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -315,6 +342,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 新加坡
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Singapore.svg
     type: select
     proxies:
       - 新加坡-自动选择
@@ -322,6 +350,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇸🇬|新加坡|狮城|(?<![A-Za-z])SGP?(?![A-Za-z])|singapore)
   - name: 新加坡-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -330,6 +359,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 台湾
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Taiwan.svg
     type: select
     proxies:
       - 台湾-自动选择
@@ -337,6 +367,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(🇹🇼|台湾|台北|高雄|(?<![A-Za-z])TWN?(?![A-Za-z])|taiwan)
   - name: 台湾-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -345,6 +376,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 低倍率节点
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Available.svg
     type: select
     proxies:
       - 低倍率节点-自动选择
@@ -352,6 +384,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(^(?!.*(?:剩|期)).*(?:(?<![\d.])0(\.[0-5]|[*×✕✖⨯⨉x倍]))|(?:[*×✕✖⨯⨉x]0(?:\s|$))|^(?!.*(?:客户端|软件)).*下载|低倍|实验性|(?<![A-Za-z])free(?![A-Za-z]))
   - name: 低倍率节点-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -360,6 +393,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 高倍率节点
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Airport.svg
     type: select
     proxies:
       - 高倍率节点-自动选择
@@ -367,6 +401,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(?:[*×✕✖⨯⨉x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?)|(?:(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×✕✖⨯⨉x]))
   - name: 高倍率节点-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
@@ -375,6 +410,7 @@ proxy-groups:
     interval: 600
     lazy: true
   - name: 家宽节点
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Home.svg
     type: select
     proxies:
       - 家宽节点-自动选择
@@ -382,6 +418,7 @@ proxy-groups:
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
     filter: (?i)(家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential)
   - name: 家宽节点-自动选择
+    icon: https://fastly.jsdelivr.net/gh/AIsouler/MyClash@main/Icons/svg/Auto.svg
     type: url-test
     include-all-proxies: true
     exclude-filter: (?i)(剩余流量|到期时间|订阅更新|expire|traffic)
