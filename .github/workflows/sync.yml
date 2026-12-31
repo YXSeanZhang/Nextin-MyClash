@@ -1,0 +1,37 @@
+name: Sync MyClash
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sync.cjs, groups.json, package.json, package-lock.json, .github/workflows/sync.yml]
+permissions:
+  contents: write
+concurrency:
+  group: nextin-main
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Fetch upstream YAML and validate Nextin templates
+        run: |
+          curl -fsSL --proto '=https' --max-time 45 --retry 3 --max-filesize 1500000 https://raw.githubusercontent.com/AIsouler/MyClash/main/Config/mihomoConfig.yaml -o "$RUNNER_TEMP/upstream.yaml"
+          node sync.cjs "$RUNNER_TEMP/upstream.yaml"
+      - name: Publish only changed templates
+        run: |
+          git add -- MyClash-Nextin.yaml MyClash-Nextin-PNG.yaml
+          if git diff --cached --quiet; then echo "Already current"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync MyClash routing for Nextin'
+          git push origin HEAD:main
